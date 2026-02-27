@@ -1,0 +1,8 @@
+{
+  "name": "MediConnect Clinic",
+  "description": "A modern healthcare platform for booking appointments, video consultations, and managing medical records.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
